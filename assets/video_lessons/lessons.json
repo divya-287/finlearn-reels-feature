@@ -1,0 +1,175 @@
+{
+  "lessons": [
+    {
+      "id": "01-needs-vs-wants",
+      "title": "Needs, Wants, and Your Next Move",
+      "video": "assets/video_lessons/videos/01-needs-vs-wants.mp4",
+      "explain_simply": "A need is something important for daily life, like transport to class. A want is an extra you enjoy. Opportunity cost is what you give up when you choose one option. Plan essentials first, then make room for wants when you can.",
+      "quiz": [
+        {
+          "question": "What does opportunity cost mean?",
+          "options": [
+            "The money you earn from a purchase",
+            "What you give up when choosing one option",
+            "A fee every student must pay",
+            "A discount on a needed item"
+          ],
+          "correct_index": 1,
+          "explanation": "Choosing one option means giving up another possible use for that money."
+        }
+      ]
+    },
+    {
+      "id": "02-pm-vidyalaxmi",
+      "title": "PM-Vidyalaxmi: Loan Portal, Real Steps",
+      "video": "assets/video_lessons/videos/02-pm-vidyalaxmi.mp4",
+      "explain_simply": "PM-Vidyalaxmi is an online portal for education-loan applications to member banks. Students register, complete the Common Education Loan Application Form, upload requested documents, and can choose up to three member banks. Loan approval and interest-support eligibility depend on the applicable rules and bank process.",
+      "quiz": [
+        {
+          "question": "What does PM-Vidyalaxmi mainly help students do?",
+          "options": [
+            "Apply for education loans from member banks",
+            "Receive a guaranteed scholarship",
+            "Avoid repaying borrowed money",
+            "Get automatic admission to college"
+          ],
+          "correct_index": 0,
+          "explanation": "The portal supports loan applications. It does not guarantee a bank will approve a loan."
+        }
+      ]
+    },
+    {
+      "id": "03-pm-usp-scholarship",
+      "title": "PM-USP CSSS: Check the Scholarship Rules",
+      "video": "assets/video_lessons/videos/03-pm-usp-scholarship.mp4",
+      "explain_simply": "PM-USP CSSS is a scholarship scheme for eligible college and university students. Merit-cum-means means academic performance and family-income conditions both matter, along with other current rules. Check the current National Scholarship Portal listing and your institution's verification process before applying.",
+      "quiz": [
+        {
+          "question": "What does merit-cum-means mean?",
+          "options": [
+            "Only family income matters",
+            "Academic performance and family-income conditions both matter",
+            "Every applicant receives full fees",
+            "It is a loan that must be repaid"
+          ],
+          "correct_index": 1,
+          "explanation": "The scheme considers academic performance and family-income conditions, along with its other eligibility rules."
+        }
+      ]
+    },
+    {
+      "id": "04-emergency-fund",
+      "title": "Emergency Fund: Your Backup Plan",
+      "video": "assets/video_lessons/videos/04-emergency-fund.mp4",
+      "explain_simply": "An emergency fund is money kept aside for unexpected costs such as a repair or urgent travel. Start with an amount that fits your situation, keep it accessible, and refill it after using it.",
+      "quiz": [
+        {
+          "question": "What is an emergency fund meant for?",
+          "options": [
+            "Planned weekly snacks",
+            "Unexpected costs",
+            "Risky bets",
+            "Regular subscriptions"
+          ],
+          "correct_index": 1,
+          "explanation": "It is a reserve for unplanned expenses, not routine spending."
+        }
+      ]
+    },
+    {
+      "id": "05-saving-vs-investing",
+      "title": "Saving or Investing? Check the Timeline",
+      "video": "assets/video_lessons/videos/05-saving-vs-investing.mp4",
+      "explain_simply": "Saving keeps money available for nearer-term needs. Liquidity means how easily you can access it. Investing aims for longer-term growth, but values can go down as well as up, so returns are not guaranteed.",
+      "quiz": [
+        {
+          "question": "What is liquidity?",
+          "options": [
+            "How quickly you can access money",
+            "A guaranteed investment return",
+            "A monthly fee",
+            "The date a loan is approved"
+          ],
+          "correct_index": 0,
+          "explanation": "Liquidity describes how easily an asset or savings can be turned into money you can use."
+        }
+      ]
+    },
+    {
+      "id": "06-monthly-budget",
+      "title": "Budget Your Stipend Without Killing the Fun",
+      "video": "assets/video_lessons/videos/06-monthly-budget.mp4",
+      "explain_simply": "A budget is a plan for money coming in and going out. Fixed costs are regular bills; variable costs change. Cash flow is income minus expenses. Use a split that fits your real costs and adjust it as needed.",
+      "quiz": [
+        {
+          "question": "What is cash flow?",
+          "options": [
+            "Money in minus money out",
+            "A fixed scholarship amount",
+            "A bank's loan interest rate",
+            "The number of payments you make"
+          ],
+          "correct_index": 0,
+          "explanation": "Cash flow compares the money coming in with the money going out."
+        }
+      ]
+    },
+    {
+      "id": "07-track-spending",
+      "title": "Where Did Your Money Go? Track It",
+      "video": "assets/video_lessons/videos/07-track-spending.mp4",
+      "explain_simply": "An expense log records what you spent, how much, and when. Grouping expenses into categories helps you spot patterns and make choices without judging yourself for every purchase.",
+      "quiz": [
+        {
+          "question": "What should a simple expense log record?",
+          "options": [
+            "Amount, purpose, and date",
+            "Only your bank balance",
+            "Your friends' spending",
+            "Only large purchases"
+          ],
+          "correct_index": 0,
+          "explanation": "A useful log records the amount, what it was for, and when you spent it."
+        }
+      ]
+    },
+    {
+      "id": "08-pm-yasasvi",
+      "title": "PM YASASVI: The College Scheme",
+      "video": "assets/video_lessons/videos/08-pm-yasasvi.mp4",
+      "explain_simply": "PM YASASVI has separate school and college schemes. The college component is for eligible OBC, EBC, and DNT students. DNT means Denotified, Nomadic, and Semi-Nomadic Tribes. Eligibility depends on current rules, notified institutions, and available slots. Check the exact National Scholarship Portal listing and confirm details with your college.",
+      "quiz": [
+        {
+          "question": "What should you check for the PM YASASVI college scheme?",
+          "options": [
+            "Only your category",
+            "Current eligibility, notified institution, course, and slots",
+            "A guaranteed award for every applicant",
+            "Only the video deadline"
+          ],
+          "correct_index": 1,
+          "explanation": "Eligibility and allocated slots apply, so students should verify the current scheme and institution details."
+        }
+      ]
+    },
+    {
+      "id": "09-post-matric-scholarship-st",
+      "title": "ST Post-Matric Scholarship: Your Next Step",
+      "video": "assets/video_lessons/videos/09-post-matric-scholarship-st.mp4",
+      "explain_simply": "Post-matric means study after Class 10. ST means Scheduled Tribe. This scholarship can support eligible study in recognized courses. The State or Union Territory where the student is domiciled administers the scheme, so use its current official notice or the National Scholarship Portal and check local rules.",
+      "quiz": [
+        {
+          "question": "What does post-matric mean in this scholarship name?",
+          "options": [
+            "Before Class 10",
+            "After Class 10",
+            "Only postgraduate study",
+            "A loan after graduation"
+          ],
+          "correct_index": 1,
+          "explanation": "Post-matric refers to education after Class 10; course and local eligibility rules still apply."
+        }
+      ]
+    }
+  ]
+}
